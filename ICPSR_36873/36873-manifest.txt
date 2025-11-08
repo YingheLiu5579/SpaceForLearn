@@ -1,0 +1,264 @@
+File Manifest for ICPSR 36873
+
+Waite, Linda J., Kathleen A. Cagney, William Dale, Louise C. Hawkley,
+Elbert S. Huang, Diane S. Lauderdale, Edward O. Laumann, Martha K.
+McClintock, Colm A. O'Muircheartaigh, and L. Philip Schumm. National Social
+Life, Health, and Aging Project (NSHAP): Round 3 and COVID-19 Study,
+[United States], 2015-2016, 2020-2021. ICPSR36873-v9. Ann Arbor, MI: Inter-
+university Consortium for Political and Social Research [distributor],
+2024-09-09. http://doi.org/10.3886/ICPSR36873.v9
+
+Details on the version history can be found below the file listings.
+
+
+Study-level Documentation
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-descriptioncitation.pdf       -       -         -       2024-09-09  -
+
+    36873-related_literature.txt        -       -         -       daily       -
+
+    36873-manifest.txt                  -       -         -       daily       -
+
+    36873-Documentation-data_release_manual.pdf -       -         -       2024-09-05  1fd7635873c908a981f2952f6c1455b1
+
+    36873-Documentation-rest_pub_variable_compare.xlsx -       -         -       2024-09-05  3ec2819b799ebe6f4542414c213cb2be
+
+    36873-Documentation-restricted_coredata_crosswalk.xlsx -       -         -       2024-09-05  0d5de4384e94e126df3571f405a799bb
+
+    36873-Questionnaire.pdf             -       -         -       2022-11-17  c762e52ed3dd32407231ae6af2e97f1e
+
+    36873-User_agreement.pdf            -       -         -       2022-11-17  41e7ea784ba29a21bf4b1eedfe86016a
+
+
+DS0001 Core Data, Public-Use
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-0001-Codebook-ICPSR.pdf       -       -         -       2024-09-05  f01db9fddeec73fe93fae60518d1554b
+
+    36873-0001-Data.dta                 -       4,377     726     2024-09-05  3453252dac51493502c7a97a915b6c7e
+
+    36873-0001-Data.rda                 -       4,377     726     2024-09-05  8beaf01727e977e7b4ade8d77010c4ed
+
+    36873-0001-Data.sav                 -       4,377     726     2024-09-05  dc76e83a96b9cf30103be03d500d8c18
+
+    36873-0001-Data.stc                 -       4,377     726     2024-09-05  d8503ea04d3009ac360dcfa4d30623dd
+
+    36873-0001-Data.tsv                 -       4,377     726     2024-09-05  4723d42d3a932f53a7699b9a087dc02a
+
+    36873-0001-Data.txt                 1501    4,377     726     2024-09-05  c13f64df08710e7237e186a3707ce6cc
+
+    36873-0001-Setup.dct                -       -         -       2024-09-05  e673f0f30701cca6e27334b4ac1ce18d
+
+    36873-0001-Setup.do                 -       -         -       2024-09-05  5759f2d4cf178d6a51d01fb637b5aa64
+
+    36873-0001-Setup.sas                -       -         -       2024-09-05  c8a9948b088fc95e8049c365c3fad134
+
+    36873-0001-Setup.sps                -       -         -       2024-09-05  31093b9c88e10c6e289d261afb422e9e
+
+    36873-0001-Supplemental_syntax.do   -       -         -       2024-09-05  e5c5f217e34b34bb8bdc45eeac7c70cb
+
+    36873-0001-Supplemental_syntax.sas  -       -         -       2024-09-05  f69a78d1a871453eafa30c097d63b07f
+
+
+DS0002 Core Data, Restricted-Use
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-0002-Codebook-ICPSR.pdf       -       -         -       2024-09-05  96460f458e76d8130c05cc5ba9c23da2
+
+
+DS0003 Social Networks Data, Public-Use
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-0003-Codebook-ICPSR.pdf       -       -         -       2024-09-05  b3abdcfc333d3a3d2012a2c30b90d5cd
+
+    36873-0003-Data.dta                 -       19,442    20      2024-09-05  1282a8c3743f356b360ed6a732522a59
+
+    36873-0003-Data.rda                 -       19,442    20      2024-09-05  750c6f177da42839dd1acd2315770c65
+
+    36873-0003-Data.sav                 -       19,442    20      2024-09-05  5e87832434b6fccd69513cd1a92e5848
+
+    36873-0003-Data.stc                 -       19,442    20      2024-09-05  9f3e00d74b2cbfaff075b42d0e3ceb3d
+
+    36873-0003-Data.tsv                 -       19,442    20      2024-09-05  7befe5c9e5e8310fc1ebc300ebf3a4b4
+
+    36873-0003-Data.txt                 43      19,442    20      2024-09-05  72f228cf1c9d685792e04ffb0a8d1ff8
+
+    36873-0003-Setup.dct                -       -         -       2024-09-05  93a98ae2456491bc9ce405812c8e3364
+
+    36873-0003-Setup.do                 -       -         -       2024-09-05  fb1bb4938907d68472016267c1144a15
+
+    36873-0003-Setup.sas                -       -         -       2024-09-05  423c38837f390721822e66a06a2b9302
+
+    36873-0003-Setup.sps                -       -         -       2024-09-05  d78382d95baa373ce0c3bfea3248abb8
+
+    36873-0003-Supplemental_syntax.do   -       -         -       2024-09-05  c224bf99cdc6e508b5d5a4bb47f2e664
+
+    36873-0003-Supplemental_syntax.sas  -       -         -       2024-09-05  76a80f2aa16ee85dec523aaf589f6c31
+
+
+DS0004 Social Networks Data, Restricted-Use
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-0004-Codebook-ICPSR.pdf       -       -         -       2024-09-05  4ed42b58942972b456053a412c639f01
+
+
+DS0005 Disposition of Returning Respondent Partner Data, Public-Use
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-0005-Codebook-ICPSR.pdf       -       -         -       2024-09-05  35273acc8f60c443ea6590c6e1219b95
+
+    36873-0005-Data.dta                 -       3,317     4       2024-09-05  6830e7f921e9009a09d91d9e4db8762c
+
+    36873-0005-Data.rda                 -       3,317     4       2024-09-05  4ddb22c8f68878d4f7f4223f60e69620
+
+    36873-0005-Data.sav                 -       3,317     4       2024-09-05  4f9052e717e6485511beb6b2727731f5
+
+    36873-0005-Data.stc                 -       3,317     4       2024-09-05  11a94de669b88173e95192afd61f449c
+
+    36873-0005-Data.tsv                 -       3,317     4       2024-09-05  eab784273335c51afebd12da82562263
+
+    36873-0005-Data.txt                 10      3,317     4       2024-09-05  205ed876d4405136801d241951ff4e1c
+
+    36873-0005-Setup.dct                -       -         -       2024-09-05  bffb547876b6c2398ff5e83adfeae3c8
+
+    36873-0005-Setup.do                 -       -         -       2024-09-05  a476a7a692247cca4d14d6e2cc083a85
+
+    36873-0005-Setup.sas                -       -         -       2024-09-05  0b9c7ab0b0ffc2cace68c76f6daf4417
+
+    36873-0005-Setup.sps                -       -         -       2024-09-05  abbaea17e1ce5c98dfcc6570639bde20
+
+    36873-0005-Supplemental_syntax.do   -       -         -       2024-09-05  83a7f26ff301d1b8145d27f61d221e94
+
+    36873-0005-Supplemental_syntax.sas  -       -         -       2024-09-05  f97389e3f794a763056679b83e768159
+
+
+DS0007 Proxy Data, Public-Use
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-0007-Codebook-ICPSR.pdf       -       -         -       2024-09-05  7acf0f1b10f95632059af99c06f0a768
+
+    36873-0007-Data.dta                 -       587       19      2024-09-05  3453ca332232d76cb93810c21940c5fc
+
+    36873-0007-Data.rda                 -       587       19      2024-09-05  f4697ca6cc8dd5259cb7021b21d6f8ae
+
+    36873-0007-Data.sav                 -       587       19      2024-09-05  ee59fac3dd02828a5e426dc96f3b2dd4
+
+    36873-0007-Data.stc                 -       587       19      2024-09-05  bf68b70e6becb58c58ffb001d9b0a79e
+
+    36873-0007-Data.tsv                 -       587       19      2024-09-05  c2605f6db660aed9189f301403dbee31
+
+    36873-0007-Data.txt                 50      587       19      2024-09-05  bac78808f51fb9b80052a9a620d9403e
+
+    36873-0007-Setup.dct                -       -         -       2024-09-05  4ccf41e05ba81ad118d2717a49216a55
+
+    36873-0007-Setup.do                 -       -         -       2024-09-05  28434584ec3457465e29e37051745294
+
+    36873-0007-Setup.sas                -       -         -       2024-09-05  b93751bd0dace2bb9349b711c705bb9b
+
+    36873-0007-Setup.sps                -       -         -       2024-09-05  e9f1ccb1aed17f7d03bc8e9cf0031505
+
+    36873-0007-Supplemental_syntax.do   -       -         -       2024-09-05  7ad6c02c1ce1de675b88a512d38cfbcc
+
+    36873-0007-Supplemental_syntax.sas  -       -         -       2024-09-05  de4f877750eb217160af1b7757052503
+
+
+DS0009 Original NSHAP Round 3 Stata Public-Use Data Files
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-0009-Documentation-README.txt -       -         -       2024-09-05  4e3a2827de505e542d0efd9904ff329a
+
+    36873-0009-Zipped_package.zip       -       -         -       2024-09-05  c47c1ebc82f77450740c8d0c5719fc60
+
+
+DS0011 COVID-19 Sub-Study Data, Public-Use
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-0011-Codebook-ICPSR.pdf       -       -         -       2024-09-05  6bca182054219b5d70cf08447cf9b524
+
+    36873-0011-Data.dta                 -       2,429     99      2024-09-05  4365acb7a5e41a6e2986885ccee7ddad
+
+    36873-0011-Data.rda                 -       2,429     99      2024-09-05  80b7a94850075d043e483d20a1d34189
+
+    36873-0011-Data.sav                 -       2,429     99      2024-09-05  9eccca7bc885a50d0061989c60e16835
+
+    36873-0011-Data.stc                 -       2,429     99      2024-09-05  84509c364e87b0afc73c915e10a4c3f1
+
+    36873-0011-Data.tsv                 -       2,429     99      2024-09-05  b409b4228f1a8a9d34c693db38dbb517
+
+    36873-0011-Data.txt                 216     2,429     99      2024-09-05  3c3e4d155417f1c9adb6a15452cda615
+
+    36873-0011-Setup.dct                -       -         -       2024-09-05  1b9b6a609aa84335cc6a88583aa47fbe
+
+    36873-0011-Setup.do                 -       -         -       2024-09-05  626c106a7fffd9ef601585ae434b4288
+
+    36873-0011-Setup.sas                -       -         -       2024-09-05  6302d8f4b7417c277b0256320cc34766
+
+    36873-0011-Setup.sps                -       -         -       2024-09-05  b95679dc58521d2001b355ad46dad1c0
+
+    36873-0011-Supplemental_syntax.do   -       -         -       2024-09-05  9f7d9aac9e89ae32b22bbd0b0712b458
+
+    36873-0011-Supplemental_syntax.sas  -       -         -       2024-09-05  5326a3580db825ac45cdf084983645df
+
+
+DS0012 COVID-19 Sub-Study Data, Restricted-Use
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-0012-Codebook-ICPSR.pdf       -       -         -       2024-09-05  c15bb516284f959def28f661772c899d
+
+
+DS0013 Medications Data, Restricted-Use
+
+    Filename                            Record  Record    Var.    Date        MD5
+                                        Length  Count     Count   Updated     Checksum
+
+    36873-0013-Codebook-ICPSR.pdf       -       -         -       2024-09-05  602eaf7a6678e91ea05b54642dcb7237
+
+
+Version History
+
+2024-09-09 The study has been updated to remove outdated codebooks for DS1-
+8.  2024-09-05 The study has been updated to remove duplicate zip packages
+containing outdated versions of the data for DS9-13. Crosswalk files have
+also been removed from the previously available zip package and instead
+made available as individual study-level files for download.  2022-11-17
+The Data Release Manual has been removed from the zip file and can now be
+found as a study-level file.  2022-11-14 The NSHAP Round 3 data have been
+updated to reflect the following changes from the data provider: new to
+Round 3 Core data variables; changes at the case level to the social
+networks data. ICPSR has also updated datasets and documentation with
+respect to formatting across all datasets except the Disposition or Proxy
+data files. Data that were previously released "as-is" have been curated.
+2021-12-13 This study has been updated with public and restricted versions
+of the Round 3 COVID-19 Sub-Study data, a COVID-19 Sub-Study questionnaire,
+new Round 3 Medications data, updated study crosswalks, new study-level
+variable comparison, and a user guide that outlines the most recent changes
+to the data.  2019-03-08 This collection was updated to include resupplied
+restricted versions as well as public versions of the Core Data, Social
+Networks Data, Disposition of Returning Respondent Partner Data, and the
+Original NSHAP Wave 3 Data Files. Public and restricted versions of Proxy
+Data have also been added to the collection.  2018-04-26 Study has been
+updated to fully curate previously expedited release of study.  2017-10-25
+The readme file was included as a publicly available document; the version
+number for this collection will not be changed as this was an oversight
+during the initial release.
